@@ -42,7 +42,7 @@ Restart Cursor, then confirm the `techprufer` MCP server appears and run login.
 .
 ├── .cursor-plugin/plugin.json   # Marketplace manifest
 ├── mcp.json                     # MCP server definition
-├── assets/logo-marketplace.png  # 1:1 marketplace logo
+├── assets/logo.svg              # 1:1 TechPrufer mark (SVG)
 ├── skills/techprufer-mcp/       # Agent skill
 └── README.md
 ```
