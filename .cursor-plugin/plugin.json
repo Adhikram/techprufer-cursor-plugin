@@ -1,0 +1,22 @@
+{
+  "name": "techprufer",
+  "displayName": "TechPrufer",
+  "version": "0.1.0",
+  "description": "TechPrufer MCP for Cursor — tailor resumes and build profiles from your AI tool via /techprufer/tailor and /techprufer/build-profile.",
+  "author": {
+    "name": "Adhikram Maitra",
+    "email": "adhikrammaitra@gmail.com"
+  },
+  "homepage": "https://techprufer.com",
+  "repository": "https://github.com/Adhikram/techprufer-cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "techprufer",
+    "resume",
+    "tailor",
+    "profile",
+    "jobs"
+  ],
+  "logo": "assets/logo-marketplace.png"
+}

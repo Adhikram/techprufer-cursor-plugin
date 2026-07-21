@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "techprufer": {
+      "command": "npx",
+      "args": ["-y", "techprufer-mcp"]
+    }
+  }
+}
