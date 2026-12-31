@@ -1,8 +1,8 @@
 {
   "name": "techprufer",
   "displayName": "TechPrufer",
-  "version": "0.1.0",
-  "description": "TechPrufer MCP for Cursor — tailor resumes and build profiles from your AI tool via /techprufer/tailor and /techprufer/build-profile.",
+  "version": "0.1.1",
+  "description": "Tailor your resume to a job from Cursor, or build one from a PDF. Run /techprufer/tailor or /techprufer/build-profile.",
   "author": {
     "name": "Adhikram Maitra",
     "email": "adhikrammaitra@gmail.com"
